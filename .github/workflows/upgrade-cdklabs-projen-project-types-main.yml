@@ -21,7 +21,7 @@ jobs:
           ref: main
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
       - name: Install dependencies
         id: install_dependencies
         run: yarn install --check-files --frozen-lockfile
